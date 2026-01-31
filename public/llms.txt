@@ -1,0 +1,9 @@
+# LLMs.txt
+# This file provides information about the use of AI tools in the creation of this website.
+
+Website: https://binnicordova.com/
+Author: Binni Cordova
+Date: 2025-10-26
+
+AI Tools Used:
+- GitHub Copilot
