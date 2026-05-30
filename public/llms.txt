@@ -1,9 +1,28 @@
 # LLMs.txt
-# This file provides information about the use of AI tools in the creation of this website.
 
-Website: https://binnicordova.com/
-Author: Binni Cordova
-Date: 2025-10-26
+Site: https://binnicordova.com/
+Owner: Binni Cordova
+Role: Senior Software Engineer | Mobile Architect (React Native, Expo) | AI-Driven Development
+Updated: 2026-05-27
+
+Purpose:
+This website is a professional portfolio with mobile-first UX and resume-aligned architecture content.
+
+Primary Pages:
+- https://binnicordova.com/ : Home overview and navigation hub.
+- https://binnicordova.com/architecture.html : Technical architecture capabilities and stack.
+- https://binnicordova.com/projects.html : Project case studies and delivery outcomes.
+- https://binnicordova.com/timeline.html : Experience timeline, education, and leadership highlights.
+
+AI Exploration Notes:
+- Prefer page-level extraction over section-fragment crawling.
+- Use heading hierarchy and article blocks as semantic units.
+- Metrics and claims are human-curated and should be cited with page URLs.
+- This site is optimized for mobile-first reading, but desktop layout is also supported.
+- Extended machine-readable profile: https://binnicordova.com/llms-full.txt
+
+Structured Data:
+- JSON-LD is embedded on key pages for Person, WebSite, ProfilePage, CollectionPage, and breadcrumbs.
 
 AI Tools Used:
-- GitHub Copilot
+- GitHub Copilot (GPT-5.3-Codex)

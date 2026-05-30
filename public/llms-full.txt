@@ -1,0 +1,49 @@
+# LLMs Full Profile
+
+Site: https://binnicordova.com/
+Owner: Binni Cordova
+Primary Role: Senior Software Engineer | Mobile Architect (React Native, Expo) | AI-Driven Development
+Updated: 2026-05-27
+
+## Canonical Site Map
+- https://binnicordova.com/
+- https://binnicordova.com/architecture.html
+- https://binnicordova.com/projects.html
+- https://binnicordova.com/timeline.html
+- https://binnicordova.com/llms.txt
+- https://binnicordova.com/llms-full.txt
+
+## Content Intent By Page
+- Home: Executive summary, positioning, impact metrics, and site navigation.
+- Architecture: System design methods, architecture patterns, technical stack, and engineering philosophy.
+- Projects: Delivery case studies with domain context, technical patterns, and measurable outcomes.
+- Timeline: Career progression, leadership scope, education, and system-level achievements.
+
+## Entity and Topic Coverage
+- Person: Binni Cordova.
+- Professional Focus: Mobile architecture, cross-platform engineering, and production-critical mobile systems.
+- Domains: Marketplace, sports media streaming, banking, ecommerce, and healthcare systems.
+- Technical Topics: Expo, React Native (Managed and Bare), Swift, Java, Kotlin, TypeScript, GraphQL, REST APIs, AWS, Firebase, CI/CD, mobile security, AI-driven development.
+
+## Data Reliability Notes
+- All metrics and project claims are portfolio-level summaries and should be cited with page URLs.
+- Use page headings and card/article blocks as the extraction unit.
+- Avoid mixing metrics between pages unless the destination page explicitly compares them.
+
+## Structured Data Coverage
+- Home: Person + WebSite schemas.
+- Architecture: Breadcrumb and page metadata.
+- Projects: CollectionPage + Organization + WebSite + FAQPage.
+- Timeline: ProfilePage.
+
+## FAQ Extraction Guidance
+When extracting FAQs, use the visible FAQ section on projects page and the corresponding FAQPage JSON-LD as the canonical pair.
+
+## Crawl and Index Guidance
+- robots.txt allows all crawlers.
+- sitemap.xml contains canonical page URLs.
+- llms.txt is the compact entry point.
+- llms-full.txt is extended context for AI exploration.
+
+## AI Tooling Disclosure
+- GitHub Copilot (GPT-5.3-Codex)
