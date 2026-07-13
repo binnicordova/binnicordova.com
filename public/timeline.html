@@ -26,8 +26,8 @@
     "url": "https://binnicordova.com/timeline.html"
   }
   </script>
-  <script src="https://cdn.tailwindcss.com"></script>
-  <link rel="stylesheet" href="https://unpkg.com/aos@2.3.4/dist/aos.css" />
+  <script src="/assets/vendor/tailwindcss-cdn.js"></script>
+  <link rel="stylesheet" href="/assets/vendor/aos.css" />
   <script>
     tailwind.config = {
       darkMode: 'class',
@@ -51,9 +51,7 @@
       }
     }
   </script>
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/assets/fonts/fonts.css" />
   <link rel="stylesheet" href="/common/site.css" />
   <style>
     body { background: radial-gradient(circle at 8% -10%, rgba(68,226,205,.14), transparent 32%), #051424; }
@@ -63,24 +61,24 @@
   <div id="site-header"></div>
 
   <main class="max-w-6xl mx-auto px-4 md:px-8 pt-10 pb-24">
-    <p data-aos="fade-down" class="font-mono text-[11px] uppercase tracking-[0.2em] text-accent">Experience & Leadership</p>
-    <h1 data-aos="fade-up" data-aos-delay="80" class="font-heading text-5xl md:text-7xl leading-[0.95] mt-4">Experience <span class="text-accent">Timeline</span></h1>
-    <p data-aos="fade-up" data-aos-delay="140" class="text-muted max-w-3xl mt-6 text-lg">A resume-aligned timeline of large-scale mobile engineering delivery across U.S. and EU organizations, from healthcare systems to streaming, banking, ecommerce, and marketplace platforms.</p>
+    <p data-i18n="timeline.hero.badge" data-aos="fade-down" class="font-mono text-[11px] uppercase tracking-[0.2em] text-accent">Experience & Leadership</p>
+    <h1 data-i18n-html="true" data-i18n="timeline.hero.title" data-aos="fade-up" data-aos-delay="80" class="font-heading text-5xl md:text-7xl leading-[0.95] mt-4">Experience <span class="text-accent">Timeline</span></h1>
+    <p data-i18n="timeline.hero.description" data-aos="fade-up" data-aos-delay="140" class="text-muted max-w-3xl mt-6 text-lg">A resume-aligned timeline of large-scale mobile engineering delivery across U.S. and EU organizations, from healthcare systems to streaming, banking, ecommerce, and marketplace platforms.</p>
 
     <section class="mt-10 space-y-5" aria-label="Professional timeline">
       <article data-aos="fade-up" class="rounded-xl border border-accent/40 bg-panel/80 p-6">
         <div class="flex flex-wrap justify-between gap-3">
           <div>
             <h2 class="font-heading text-4xl">The Coca-Cola Company</h2>
-            <p class="text-accent">Senior Full Stack React Native Engineer - Marketplace</p>
+            <p data-i18n="timeline.roles.coca" class="text-accent">Senior Full Stack React Native Engineer - Marketplace</p>
           </div>
           <p class="font-mono text-xs uppercase tracking-[0.12em] text-accent">Apr 2025 - Present</p>
         </div>
         <ul class="mt-4 space-y-2 text-muted list-disc pl-5">
-          <li>Built native modules in Swift and Java for secure biometrics and encrypted storage.</li>
-          <li>Led architectural rebuild into an offline-first React Native platform for low-connectivity reliability.</li>
-          <li>Designed a scalable backend-for-frontend architecture on AWS and established mobile architecture standards.</li>
-          <li>Mentored engineers and partnered with U.S.-based stakeholders on release coordination and architecture decisions.</li>
+          <li data-i18n="timeline.coca.item1">Built production native modules (Swift / Java) for secure biometrics and encrypted storage with TypeScript bindings and unit tests.</li>
+          <li data-i18n="timeline.coca.item2">Led an offline-first React Native migration with robust sync, background queues, and conflict resolution to improve reliability in low-connectivity environments.</li>
+          <li data-i18n="timeline.coca.item3">Designed and owned a scalable AWS Backend-for-Frontend (BFF) using GraphQL and CI/CD for efficient mobile delivery.</li>
+          <li data-i18n="timeline.coca.item4">Mentored engineers, owned release cadence and CI/CD workflows, and partnered with stakeholders on architecture and observability strategy.</li>
         </ul>
       </article>
 
@@ -88,14 +86,14 @@
         <div class="flex flex-wrap justify-between gap-3">
           <div>
             <h2 class="font-heading text-4xl">NFL+</h2>
-            <p class="text-muted">Senior React Native Engineer - Media</p>
+            <p data-i18n="timeline.roles.nfl" class="text-muted">Senior React Native Engineer - Media</p>
           </div>
           <p class="font-mono text-xs uppercase tracking-[0.12em] text-muted">Feb 2024 - Mar 2025</p>
         </div>
         <ul class="mt-4 space-y-2 text-muted list-disc pl-5">
-          <li>Architected and optimized cross-platform TheoPlayerSDK video playback serving millions of users.</li>
-          <li>Improved startup performance and memory footprint in high-traffic environments.</li>
-          <li>Designed scalable architecture for live and on-demand streaming workloads.</li>
+          <li data-i18n="timeline.nfl.item1">Architected cross-platform TheoPlayerSDK playback, integrated streaming observability, and defined performance SLAs for live event delivery.</li>
+          <li data-i18n="timeline.nfl.item2">Reduced startup time and memory footprint through targeted performance profiling and tuning.</li>
+          <li data-i18n="timeline.nfl.item3">Built CI/CD pipelines and scalable architecture for high-concurrency live and on-demand streaming.</li>
         </ul>
       </article>
 
@@ -103,14 +101,14 @@
         <div class="flex flex-wrap justify-between gap-3">
           <div>
             <h2 class="font-heading text-4xl">Itau Bank</h2>
-            <p class="text-muted">React Native Engineer - Banking</p>
+            <p data-i18n="timeline.roles.itau" class="text-muted">React Native Engineer - Banking</p>
           </div>
           <p class="font-mono text-xs uppercase tracking-[0.12em] text-muted">Dec 2021 - Feb 2024</p>
         </div>
         <ul class="mt-4 space-y-2 text-muted list-disc pl-5">
-          <li>Built secure banking features from scratch, including biometric authentication and encrypted transactions.</li>
-          <li>Created reusable native modules and maintained 90%+ automated test coverage.</li>
-          <li>Strengthened CI/CD pipelines and collaborated with backend and security teams for compliance standards.</li>
+          <li data-i18n="timeline.itau.item1">Implemented biometric authentication, encrypted transaction flows, and secure storage to meet banking security requirements.</li>
+          <li data-i18n="timeline.itau.item2">Delivered reusable native modules with comprehensive test automation (unit and integration) and TypeScript definitions.</li>
+          <li data-i18n="timeline.itau.item3">Improved CI/CD pipelines and partnered with security and backend teams to meet compliance and audit standards.</li>
         </ul>
       </article>
 
@@ -118,15 +116,15 @@
         <div class="flex flex-wrap justify-between gap-3">
           <div>
             <h2 class="font-heading text-4xl">Platanitos</h2>
-            <p class="text-muted">Full Stack React Native Engineer - Ecommerce</p>
+            <p data-i18n="timeline.roles.platanitos" class="text-muted">Full Stack React Native Engineer - Ecommerce</p>
           </div>
           <p class="font-mono text-xs uppercase tracking-[0.12em] text-muted">Mar 2019 - Dec 2021</p>
         </div>
         <ul class="mt-4 space-y-2 text-muted list-disc pl-5">
-          <li>Led migration from legacy web architecture to Mobile React Native plus Expo.</li>
-          <li>Delivered cross-platform releases for iOS, Android, and Huawei AppGallery.</li>
-          <li>Built ecommerce flows integrating Mercado Pago, Algolia, and Firebase.</li>
-          <li>Managed and mentored a remote engineering team while owning release pipelines and deployment strategy.</li>
+          <li data-i18n="timeline.platanitos.item1">Led migration from legacy web to React Native + Expo, establishing EAS build pipelines and OTA update flows.</li>
+          <li data-i18n="timeline.platanitos.item2">Delivered cross-platform releases (iOS, Android, Huawei) and managed store release strategies.</li>
+          <li data-i18n="timeline.platanitos.item3">Designed ecommerce flows integrating Mercado Pago, Algolia search, and Firebase-backed services.</li>
+          <li data-i18n="timeline.platanitos.item4">Managed and mentored a remote engineering team, owned release pipelines, and improved deployment reliability.</li>
         </ul>
       </article>
 
@@ -134,42 +132,51 @@
         <div class="flex flex-wrap justify-between gap-3">
           <div>
             <h2 class="font-heading text-4xl">Gruppo GPI</h2>
-            <p class="text-muted">Full Stack Engineer - Healthcare</p>
+            <p data-i18n="timeline.roles.gpi" class="text-muted">Full Stack Engineer - Healthcare</p>
           </div>
           <p class="font-mono text-xs uppercase tracking-[0.12em] text-muted">Mar 2018 - Mar 2019</p>
         </div>
         <ul class="mt-4 space-y-2 text-muted list-disc pl-5">
-          <li>Led development of medical annotation systems and reporting engines with JavaScript, Java, and Jasper Reports.</li>
-          <li>Contributed to healthcare web systems used across 3000 clinics and hospitals in Europe.</li>
+          <li data-i18n="timeline.gpi.item1">Led development of medical annotation systems and reporting engines with JavaScript, Java, and Jasper Reports, focusing on secure data handling.</li>
+          <li data-i18n="timeline.gpi.item2">Delivered reporting systems used by 3000+ clinics and hospitals with an emphasis on reliability and compliance.</li>
         </ul>
       </article>
     </section>
 
+    <div class="max-w-6xl mx-auto px-4 md:px-8 pb-6 text-center text-sm text-muted">
+      <p>Connect: <a href="https://linkedin.com/in/binnicordova" target="_blank" rel="noopener noreferrer" class="underline decoration-accent/60">LinkedIn</a> • <a href="https://github.com/binnicordova" target="_blank" rel="noopener noreferrer" class="underline decoration-accent/60">GitHub</a> • Available for Senior Mobile Architect roles.</p>
+    </div>
+
     <section class="mt-12 grid grid-cols-1 md:grid-cols-3 gap-4">
       <article data-aos="zoom-in" class="rounded-xl border border-line/60 bg-panel/80 p-6">
-        <p class="font-mono text-[11px] uppercase tracking-[0.14em] text-accent">Languages</p>
-        <h2 class="font-heading text-4xl mt-2">Multilingual</h2>
-        <p class="text-muted mt-2">English (Advanced), Italian (Native), Spanish (Native), German (Basic)</p>
+        <p data-i18n="timeline.summary.languages_badge" class="font-mono text-[11px] uppercase tracking-[0.14em] text-accent">Languages</p>
+        <h2 data-i18n="timeline.summary.languages_title" class="font-heading text-4xl mt-2">Multilingual</h2>
+        <p data-i18n="timeline.summary.languages_desc" class="text-muted mt-2">English (Advanced), Italian (Native), Spanish (Native), German (Basic)</p>
       </article>
       <article data-aos="zoom-in" data-aos-delay="80" class="rounded-xl border border-line/60 bg-panel/80 p-6">
-        <p class="font-mono text-[11px] uppercase tracking-[0.14em] text-accent">Education</p>
-        <h2 class="font-heading text-4xl mt-2">Software Architecture</h2>
-        <p class="text-muted mt-2">University TECSUP (Apr 2025 - Nov 2025) plus advanced training in SOLID, Clean Code, JavaScript patterns, CI/CD for React Native, Swift 5, and React Native advanced concepts.</p>
+        <p data-i18n="timeline.summary.education_badge" class="font-mono text-[11px] uppercase tracking-[0.14em] text-accent">Education</p>
+        <h2 data-i18n="timeline.summary.education_title" class="font-heading text-4xl mt-2">Software Architecture</h2>
+        <p data-i18n="timeline.summary.education_desc" class="text-muted mt-2">University TECSUP (Apr 2025 - Nov 2025) plus advanced training in SOLID, Clean Code, JavaScript patterns, CI/CD for React Native, Swift 5, and React Native advanced concepts.</p>
       </article>
       <article data-aos="zoom-in" data-aos-delay="160" class="rounded-xl border border-line/60 bg-panel/80 p-6">
-        <p class="font-mono text-[11px] uppercase tracking-[0.14em] text-accent">System Stats</p>
+        <p data-i18n="timeline.summary.stats_badge" class="font-mono text-[11px] uppercase tracking-[0.14em] text-accent">System Stats</p>
         <div class="mt-3 grid grid-cols-3 gap-3 text-center">
-          <div><p class="font-heading text-4xl text-accent">8+</p><p class="font-mono text-[10px] uppercase text-muted">Exp_Years</p></div>
-          <div><p class="font-heading text-4xl text-accent">5</p><p class="font-mono text-[10px] uppercase text-muted">Core Roles</p></div>
-          <div><p class="font-heading text-4xl text-accent">100M+</p><p class="font-mono text-[10px] uppercase text-muted">Top Scale</p></div>
+          <div><p class="font-heading text-4xl text-accent">8+</p><p data-i18n="timeline.summary.exp_years" class="font-mono text-[10px] uppercase text-muted">Exp_Years</p></div>
+          <div><p class="font-heading text-4xl text-accent">5</p><p data-i18n="timeline.summary.core_roles" class="font-mono text-[10px] uppercase text-muted">Core Roles</p></div>
+          <div><p class="font-heading text-4xl text-accent">100M+</p><p data-i18n="timeline.summary.top_scale" class="font-mono text-[10px] uppercase text-muted">Top Scale</p></div>
         </div>
       </article>
     </section>
   </main>
 
   <div id="site-mobile-nav"></div>
-  <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+  <script src="/assets/vendor/aos.js"></script>
   <script src="/common/components.js"></script>
   <script src="/common/site.js"></script>
+  <script src="/assets/i18n.js"></script>
+  <script defer src="/__/firebase/9.22.2/firebase-app-compat.js"></script>
+  <script defer src="/__/firebase/9.22.2/firebase-analytics-compat.js"></script>
+  <script defer src="/__/firebase/init.js"></script>
+  <script src="/assets/analytics.js"></script>
 </body>
 </html>

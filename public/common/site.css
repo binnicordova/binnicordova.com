@@ -35,6 +35,51 @@
   transform: scale(0.9);
 }
 
+[data-lang-switch].active {
+  color: #44e2cd;
+  border-color: rgba(68, 226, 205, 0.7);
+  background: rgba(68, 226, 205, 0.12);
+}
+
+.mobile-lang-wrap {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+}
+
+.mobile-lang-select {
+  appearance: none;
+  -webkit-appearance: none;
+  background: rgba(13, 28, 45, 0.9);
+  color: #d4e4fa;
+  border: 1px solid rgba(58, 72, 88, 0.8);
+  border-radius: 8px;
+  padding: 6px 24px 6px 10px;
+  font-family: "IBM Plex Mono", monospace;
+  font-size: 11px;
+  line-height: 1.1;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.mobile-lang-wrap::after {
+  content: "";
+  position: absolute;
+  right: 8px;
+  width: 0;
+  height: 0;
+  border-left: 4px solid transparent;
+  border-right: 4px solid transparent;
+  border-top: 5px solid rgba(68, 226, 205, 0.85);
+  pointer-events: none;
+}
+
+.mobile-lang-select:focus {
+  outline: 2px solid rgba(68, 226, 205, 0.55);
+  outline-offset: 1px;
+  border-color: rgba(68, 226, 205, 0.6);
+}
+
 @media (prefers-reduced-motion: reduce) {
   .scroll-hover {
     transition: none;

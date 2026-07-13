@@ -7,10 +7,21 @@
   };
 
   const NAV_LINKS = [
-    { href: "/", label: "Home", icon: "home" },
-    { href: "/architecture.html", label: "Architecture", icon: "architecture" },
-    { href: "/projects.html", label: "Projects", icon: "projects" },
-    { href: "/timeline.html", label: "Timeline", icon: "timeline" }
+    { href: "/", key: "nav.home", fallback: "Home", icon: "home" },
+    { href: "/architecture.html", key: "nav.architecture", fallback: "Architecture", icon: "architecture" },
+    { href: "/projects.html", key: "nav.projects", fallback: "Projects", icon: "projects" },
+    { href: "/timeline.html", key: "nav.timeline", fallback: "Timeline", icon: "timeline" }
+  ];
+
+  const LANGUAGES = [
+    { code: "en", label: "EN" },
+    { code: "de", label: "DE" },
+    { code: "it", label: "IT" },
+    { code: "es", label: "ES" },
+    { code: "pt", label: "PT" },
+    { code: "ru", label: "RU" },
+    { code: "zh", label: "ZH" },
+    { code: "ja", label: "JA" }
   ];
 
   const PAGE_CONFIG = {
@@ -33,10 +44,41 @@
   };
 
   const DESKTOP_LABELS = {
-    "/architecture.html": "Architecture",
-    "/projects.html": "Projects",
-    "/timeline.html": "Timeline"
+    "/architecture.html": { key: "nav.architecture", fallback: "Architecture" },
+    "/projects.html": { key: "nav.projects", fallback: "Projects" },
+    "/timeline.html": { key: "nav.timeline", fallback: "Timeline" }
   };
+
+  function renderLanguageSwitcher(containerClass) {
+    const switchers = LANGUAGES.map((lang) => {
+      return (
+        '<button data-lang-switch="' +
+        lang.code +
+        '" data-i18n-attr="aria-label:lang.switch_to_' +
+        lang.code +
+        '" class="px-2 py-1 rounded border border-line/50 text-[10px] font-mono uppercase tracking-[0.08em] text-muted hover:text-accent hover:border-accent/50 transition">' +
+        lang.label +
+        "</button>"
+      );
+    }).join("");
+
+    return '<div class="' + containerClass + '">' + switchers + "</div>";
+  }
+
+  function renderMobileLanguageSelector() {
+    const options = LANGUAGES.map((lang) => {
+      return '<option value="' + lang.code + '">' + lang.label + '</option>';
+    }).join("");
+
+    return (
+      '<label class="mobile-lang-wrap">' +
+      '<span class="sr-only">Language</span>' +
+      '<select data-lang-select class="mobile-lang-select" aria-label="Language selector">' +
+      options +
+      "</select>" +
+      "</label>"
+    );
+  }
 
   function normalizePath(pathname) {
     if (!pathname || pathname === "/") {
@@ -58,20 +100,28 @@
       .map((href) => {
         const isActive = currentPath === href;
         const linkClass = isActive ? "text-accent" : "hover:text-accent";
-        return '<a href="' + href + '" class="' + linkClass + '">' + DESKTOP_LABELS[href] + "</a>";
+        return '<a href="' + href + '" data-i18n="' + DESKTOP_LABELS[href].key + '" class="' + linkClass + '">' + DESKTOP_LABELS[href].fallback + '</a>';
       })
       .join("");
 
-    const topMobileLabel = (page === "index") ? "Portfolio" : (DESKTOP_LABELS["/" + page + ".html"] || "Portfolio");
+    const topMobileLabel = (page === "index")
+      ? { key: "nav.portfolio", fallback: "Portfolio" }
+      : (DESKTOP_LABELS["/" + page + ".html"] || { key: "nav.portfolio", fallback: "Portfolio" });
 
     headerSlot.innerHTML =
       '<header class="sticky top-0 z-30 border-b border-line/50 backdrop-blur bg-bg/80">' +
       '<div class="max-w-6xl mx-auto px-4 md:px-8 h-16 flex items-center justify-between">' +
       '<a href="/" class="font-heading font-semibold text-2xl tracking-tight">BINNI CORDOVA</a>' +
-      '<nav class="hidden md:flex gap-6 text-xs uppercase tracking-[0.14em] font-mono text-muted">' +
+      '<div class="hidden md:flex items-center gap-4">' +
+      '<nav class="flex gap-6 text-xs uppercase tracking-[0.14em] font-mono text-muted">' +
       desktopLinks +
       "</nav>" +
-      '<span class="md:hidden text-[10px] font-mono uppercase tracking-[0.2em] text-accent/80">' + topMobileLabel + '</span>' +
+      renderLanguageSwitcher("flex items-center gap-1") +
+      "</div>" +
+        '<div class="md:hidden flex items-center gap-2">' +
+      '<span data-i18n="' + topMobileLabel.key + '" class="text-[10px] font-mono uppercase tracking-[0.2em] text-accent/80">' + topMobileLabel.fallback + '</span>' +
+        renderMobileLanguageSelector() +
+      "</div>" +
       "</div>" +
       "</header>";
   }
@@ -95,8 +145,10 @@
         textClass +
         ' flex flex-col items-center justify-center">' +
         icon +
-        "<span>" +
-        item.label +
+        '<span data-i18n="' +
+        item.key +
+        '">' +
+        item.fallback +
         "</span>" +
         "</a>"
       );

@@ -1,0 +1,219 @@
+{
+  "nav": {
+    "home": "首页",
+    "architecture": "架构",
+    "projects": "项目",
+    "timeline": "时间线",
+    "portfolio": "作品集"
+  },
+  "lang": {
+    "switch_to_en": "将语言切换为英语",
+    "switch_to_de": "将语言切换为德语",
+    "switch_to_it": "将语言切换为意大利语",
+    "switch_to_es": "将语言切换为西班牙语",
+    "switch_to_pt": "将语言切换为葡萄牙语",
+    "switch_to_ru": "将语言切换为俄语",
+    "switch_to_zh": "将语言切换为中文",
+    "switch_to_ja": "将语言切换为日语"
+  },
+  "pages": {
+    "index": {
+      "meta": {
+        "title": "Binni Cordova | 高级软件工程师 | 移动架构师",
+        "description": "高级软件工程师与移动架构师，专注 React Native 与 Expo、离线优先系统、金融科技安全、媒体流媒体与 AI 驱动开发。"
+      }
+    },
+    "architecture": {
+      "meta": {
+        "title": "技术架构 | Binni Cordova 的移动系统",
+        "description": "移动架构系统图：React Native 与 Expo 工作流、安全原生模块、离线优先设计、BFF 服务与 AI 驱动开发。"
+      }
+    },
+    "projects": {
+      "meta": {
+        "title": "项目案例研究 | Binni Cordova",
+        "description": "与简历一致的移动端案例研究，涵盖平台型业务、体育流媒体、银行、电商与医疗系统。"
+      }
+    },
+    "timeline": {
+      "meta": {
+        "title": "职业经历时间线 | Binni Cordova",
+        "description": "与简历一致的职业时间线，涵盖 Coca-Cola、NFL+、Itau Bank、Platanitos 与 Gruppo GPI。"
+      }
+    }
+  },
+  "index": {
+    "hero": {
+      "badge": "系统在线 // v4.2.0",
+      "title": "高级软件工程师 <br /><span class=\"text-accent\">移动架构师（React Native、Expo）</span>",
+      "subtitle": "为金融科技、银行、媒体、医疗、平台业务与电商等行业构建数百万用户使用的关键移动系统。专长于离线优先架构、安全原生模块与 AI 驱动开发流程。",
+      "note": "精通多语言，面向全球机会并可接受 relocation。",
+      "cta_architecture": "查看技术架构",
+      "cta_projects": "浏览项目"
+    },
+    "metrics": {
+      "top_downloads": "最高项目下载量（NFL+）",
+      "domains": "覆盖行业领域",
+      "clinics": "诊所与医院"
+    },
+    "sitemap": {
+      "title": "站点地图",
+      "description": "该作品集拆分为聚焦页面，便于移动端浏览并提升 AI 解析效果。",
+      "architecture_title": "架构",
+      "architecture_desc": "BFF、无服务器架构、原生模块、离线优先系统与 AI 驱动开发。",
+      "projects_title": "项目",
+      "projects_desc": "涵盖体育、电商、金融科技与全球平台业务的案例研究。",
+      "timeline_title": "时间线",
+      "timeline_desc": "领导力历程、教育背景与系统级成果。"
+    },
+    "faq": {
+      "badge": "知识库",
+      "title": "常见问题",
+      "q1": "这里涵盖哪些类型的移动项目？",
+      "a1": "本页面涵盖体育流媒体、金融科技安全、电商现代化、无服务器架构与离线优先的平台项目。",
+      "q2": "你最常使用哪些技术？",
+      "a2": "我经常使用 Expo 和 React Native（Managed 与 Bare），以及 Swift、Java、Kotlin、TypeScript、GraphQL、REST API、AWS、GCloud 和 Firebase。",
+      "q3": "你如何针对高流量与高可靠性进行优化？",
+      "a3": "通过低延迟架构、设备级优化、弹性服务编排与完善可观测性的组合来实现。",
+      "q4": "团队可以请求架构咨询吗？",
+      "a4": "可以。请通过首页联系入口提交需求，并附上业务背景、技术约束与交付时间线。",
+      "q5": "你最推荐的 3 条 React Native 建议是什么？",
+      "a5": "有针对性地使用 memoization，避免在低性能设备上过度使用。将原生桥接封装为独立模块以提升实现质量与可维护性。使用 OTA 更新在无需完整商店发布周期的情况下快速交付紧急修复。",
+      "q6": "可以分享一个你解决过的线上 Bug 吗？",
+      "a6": "在 NFL CTV 应用中，我发现连续点击播放/暂停会触发页面大范围重渲染，导致内存泄漏。我通过隔离播放器控制状态、应用有针对性的 memoization、稳定回调并清理遗留监听器解决了该问题。",
+      "q7": "为什么企业级移动交付会选择 React Native 和 Expo？",
+      "a7": "React Native 与 Expo 能实现高效跨平台交付，同时在业务需要硬件级能力时仍可支持安全原生模块。这帮助团队减少重复投入、提升发布效率，并在规模化场景下保持可维护性。"
+    }
+  },
+  "architecture": {
+    "hero": {
+      "badge": "系统规范",
+      "title": "技术<span class=\"text-accent\">架构</span>",
+      "description": "面向大规模移动产品的生产级架构，将 React Native 与 Expo 的交付效率与原生安全模块、离线优先可靠性及云端后端系统整合在一起。"
+    },
+    "common": {
+      "production": "生产环境"
+    },
+    "cards": {
+      "bff": {
+        "title": "BFF 架构",
+        "description": "设计后端 for 前端服务，简化移动客户端、强化安全边界，并优化负载以实现低延迟体验。"
+      },
+      "native": {
+        "title": "原生模块",
+        "description": "通过 Swift、Java 和 Kotlin 扩展 React Native，实现安全生物识别、加密存储与超越 JS 层的硬件能力。",
+        "ios": "iOS 原生（Swift）",
+        "android": "Android 原生（Java/Kotlin）"
+      },
+      "offline": {
+        "title": "离线优先",
+        "description": "面向一线团队与平台业务流程的本地隐私与离线优先架构，并在弱网场景下提供稳健同步能力。",
+        "item1": "持久化本地状态与排队操作",
+        "item2": "可重试且安全的同步编排",
+        "item3": "弱连接场景下的稳定交付"
+      },
+      "serverless": {
+        "title": "无服务器架构",
+        "description": "构建云原生工作流，结合可扩展服务与 CI/CD 自动化，降低发布摩擦并提升交付可靠性。"
+      },
+      "ai": {
+        "badge": "面向未来",
+        "title": "AI 驱动开发",
+        "description": "利用代理、提示词、指令与 MCP 服务器构建 AI 原生工作流，加速架构分析、实现与质量交付。"
+      }
+    },
+    "stack": {
+      "title": "技术栈",
+      "ex": "Expo 工作流",
+      "bff": "后端 for 前端",
+      "ci": "CI/CD 交付",
+      "ai": "AI 驱动开发"
+    }
+  },
+  "projects": {
+    "hero": {
+      "badge": "精选作品",
+      "title": "项目<span class=\"text-accent\">案例研究</span>"
+    },
+    "common": {
+      "downloads": "下载量",
+      "clinics": "诊所与医院"
+    },
+    "cards": {
+      "coca": {
+        "badge": "平台业务",
+        "description": "担任高级全栈 React Native 工程师，主导离线优先架构重构、安全原生模块与基于 AWS 的可扩展 BFF 集成。",
+        "metric": "当前",
+        "metric_label": "角色时间线"
+      },
+      "nfl": {
+        "badge": "体育 + 媒体",
+        "description": "担任高级 React Native 工程师，架构并优化跨平台播放器体验，支撑企业级直播与点播场景。"
+      },
+      "itau": {
+        "badge": "银行",
+        "description": "担任 React Native 工程师，交付安全生物识别认证、加密金融交易、可复用原生模块与稳定 CI/CD。"
+      },
+      "platanitos": {
+        "badge": "电商",
+        "description": "担任全栈 React Native 工程师，主导向 React Native + Expo 迁移，发布 iOS、Android 与 Huawei 版本，并集成支付、搜索与后端服务。"
+      },
+      "gpi": {
+        "badge": "医疗",
+        "description": "担任全栈工程师，使用 JavaScript、Java 与 Jasper Reports 开发医疗标注与报告系统，服务欧洲诊疗机构。"
+      }
+    }
+  },
+  "timeline": {
+    "hero": {
+      "badge": "经验与领导力",
+      "title": "职业<span class=\"text-accent\">时间线</span>",
+      "description": "与简历一致的大规模移动工程交付时间线，覆盖美国与欧洲组织，涉及医疗系统、流媒体、银行、电商与平台业务。"
+    },
+    "roles": {
+      "coca": "高级全栈 React Native 工程师 - 平台业务",
+      "nfl": "高级 React Native 工程师 - 媒体",
+      "itau": "React Native 工程师 - 银行",
+      "platanitos": "全栈 React Native 工程师 - 电商",
+      "gpi": "全栈工程师 - 医疗"
+    },
+    "coca": {
+      "item1": "使用 Swift 与 Java 构建原生模块，实现安全生物识别与加密存储。",
+      "item2": "主导架构重构为离线优先 React Native 平台，提升弱网可靠性。",
+      "item3": "在 AWS 上设计可扩展 BFF 架构并建立移动架构标准。",
+      "item4": "指导工程师，并与美国业务方协作推进发布协调与架构决策。"
+    },
+    "nfl": {
+      "item1": "架构并优化跨平台 TheoPlayerSDK 视频播放，服务数百万用户。",
+      "item2": "在高流量环境中提升启动性能并降低内存占用。",
+      "item3": "为直播与点播工作负载设计可扩展架构。"
+    },
+    "itau": {
+      "item1": "从零构建安全银行功能，包括生物识别认证与加密交易。",
+      "item2": "创建可复用原生模块并保持 90%+ 自动化测试覆盖率。",
+      "item3": "强化 CI/CD 流程，并与后端及安全团队协作满足合规标准。"
+    },
+    "platanitos": {
+      "item1": "主导从旧有 Web 架构迁移到 Mobile React Native + Expo。",
+      "item2": "交付 iOS、Android 与 Huawei AppGallery 跨平台发布。",
+      "item3": "构建集成 Mercado Pago、Algolia 与 Firebase 的电商流程。",
+      "item4": "管理并指导远程工程团队，同时负责发布流水线与部署策略。"
+    },
+    "gpi": {
+      "item1": "主导医疗标注系统与报告引擎开发，技术栈包括 JavaScript、Java 与 Jasper Reports。",
+      "item2": "参与建设服务欧洲 3000 家诊所与医院的医疗 Web 系统。"
+    },
+    "summary": {
+      "languages_badge": "语言",
+      "languages_title": "多语言能力",
+      "languages_desc": "英语（高级）、意大利语（母语）、西班牙语（母语）、德语（基础）",
+      "education_badge": "教育",
+      "education_title": "软件架构",
+      "education_desc": "University TECSUP（2025 年 4 月 - 2025 年 11 月），并完成 SOLID、Clean Code、JavaScript 模式、React Native CI/CD、Swift 5 与 React Native 高阶课程培训。",
+      "stats_badge": "系统指标",
+      "exp_years": "经验年限",
+      "core_roles": "核心角色",
+      "top_scale": "最高规模"
+    }
+  }
+}

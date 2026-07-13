@@ -1,0 +1,219 @@
+{
+  "nav": {
+    "home": "Home",
+    "architecture": "Architecture",
+    "projects": "Projects",
+    "timeline": "Timeline",
+    "portfolio": "Portfolio"
+  },
+  "lang": {
+    "switch_to_en": "Switch language to English",
+    "switch_to_de": "Switch language to German",
+    "switch_to_it": "Switch language to Italian",
+    "switch_to_es": "Switch language to Spanish",
+    "switch_to_pt": "Switch language to Portuguese",
+    "switch_to_ru": "Switch language to Russian",
+    "switch_to_zh": "Switch language to Chinese",
+    "switch_to_ja": "Switch language to Japanese"
+  },
+  "pages": {
+    "index": {
+      "meta": {
+        "title": "Binni Cordova | Senior Software Engineer | Mobile Architect",
+        "description": "Senior Software Engineer and Mobile Architect specializing in React Native and Expo, offline-first systems, fintech security, media streaming, and AI-driven development."
+      }
+    },
+    "architecture": {
+      "meta": {
+        "title": "Technical Architecture | Mobile Systems by Binni Cordova",
+        "description": "Mobile architecture systems map: React Native and Expo workflows, secure native modules, offline-first design, BFF services, and AI-driven development."
+      }
+    },
+    "projects": {
+      "meta": {
+        "title": "Project Case Studies | Binni Cordova",
+        "description": "Resume-aligned mobile case studies across marketplace, sports streaming, banking, ecommerce, and healthcare systems."
+      }
+    },
+    "timeline": {
+      "meta": {
+        "title": "Experience Timeline | Binni Cordova",
+        "description": "Professional timeline aligned to resume experience across Coca-Cola, NFL+, Itau Bank, Platanitos, and Gruppo GPI."
+      }
+    }
+  },
+  "index": {
+    "hero": {
+      "badge": "System Online // v4.2.0",
+      "title": "Senior Software Engineer <br /><span class=\"text-accent\">Mobile Architect (React Native, Expo)</span>",
+      "subtitle": "Architecting production-critical mobile systems used by millions across fintech, banking, media, healthcare, marketplace, and ecommerce. Specialized in offline-first architecture, secure native modules, and AI-driven development workflows.",
+      "note": "Multilingual engineer open to global opportunities and relocation.",
+      "cta_architecture": "View Technical Architecture",
+      "cta_projects": "Explore Projects"
+    },
+    "metrics": {
+      "top_downloads": "Top Project Downloads (NFL+)",
+      "domains": "Domains Delivered",
+      "clinics": "Clinics and Hospitals"
+    },
+    "sitemap": {
+      "title": "Site Map",
+      "description": "This portfolio is split into focused pages for mobile-first browsing and better AI parsing.",
+      "architecture_title": "Architecture",
+      "architecture_desc": "BFF, serverless architecture, native modules, offline-first systems, and AI-driven development.",
+      "projects_title": "Projects",
+      "projects_desc": "Case studies from sports, ecommerce, fintech, and global marketplaces.",
+      "timeline_title": "Timeline",
+      "timeline_desc": "Leadership journey, education, and system-level achievements."
+    },
+    "faq": {
+      "badge": "Knowledge Base",
+      "title": "Frequently Asked Questions",
+      "q1": "What kinds of mobile projects are covered here?",
+      "a1": "This page highlights sports streaming, fintech security, ecommerce modernization, serverless architecture, and offline-first marketplace platforms.",
+      "q2": "Which technologies do you use most often?",
+      "a2": "I frequently use Expo and React Native (Managed and Bare), plus Swift, Java, Kotlin, TypeScript, GraphQL, REST APIs, AWS, GCloud, and Firebase.",
+      "q3": "How do you optimize for high traffic and reliability?",
+      "a3": "By combining low-latency architecture, device-level optimization, resilient service orchestration, and strong observability.",
+      "q4": "Can teams request architecture consulting?",
+      "a4": "Yes. Use the contact call-to-action from the home page and include context, technical constraints, and delivery timeline.",
+      "q5": "What are your top 3 React Native tips?",
+      "a5": "Use memoization with intention and avoid overusing it on low-capability devices. Build native bridges as separate modules to improve implementation quality and maintainability. Use OTA updates to deliver urgent production fixes without waiting for full app-store release cycles.",
+      "q6": "Can you share a production bug you solved?",
+      "a6": "On the NFL CTV app, I discovered a memory leak where repeated play and pause taps triggered broad rerenders across the screen. I resolved it by isolating player-control state, applying targeted memoization, stabilizing callbacks, and cleaning up lingering listeners.",
+      "q7": "Why use React Native and Expo for enterprise mobile delivery?",
+      "a7": "React Native with Expo enables fast cross-platform delivery while still supporting secure native modules when product requirements demand hardware-level integrations. It helps teams reduce duplicate effort and keep release velocity high without sacrificing quality."
+    }
+  },
+  "architecture": {
+    "hero": {
+      "badge": "System Specification",
+      "title": "Technical <span class=\"text-accent\">Architecture</span>",
+      "description": "Production architecture for large-scale mobile products, combining React Native and Expo delivery speed with native security modules, offline-first reliability, and cloud-integrated backend systems."
+    },
+    "common": {
+      "production": "Production"
+    },
+    "cards": {
+      "bff": {
+        "title": "BFF Architecture",
+        "description": "Designing backend-for-frontend services to simplify mobile clients, enforce security boundaries, and optimize payloads for low-latency app experiences."
+      },
+      "native": {
+        "title": "Native Modules",
+        "description": "Extending React Native with Swift, Java, and Kotlin modules for secure biometrics, encrypted storage, and hardware-level capabilities beyond the JS layer.",
+        "ios": "iOS Native (Swift)",
+        "android": "Android Native (Java/Kotlin)"
+      },
+      "offline": {
+        "title": "Offline-First",
+        "description": "Local-privacy and offline-first architecture for field teams and marketplace workflows, with robust synchronization for unstable network conditions.",
+        "item1": "Durable local state and queued operations",
+        "item2": "Retry-safe sync orchestration",
+        "item3": "Resilient low-connectivity delivery"
+      },
+      "serverless": {
+        "title": "Serverless Architecture",
+        "description": "Building cloud-native workflows with scalable services and CI/CD automation to reduce release friction and improve delivery reliability."
+      },
+      "ai": {
+        "badge": "Future-Proofing",
+        "title": "AI-Driven Development",
+        "description": "AI-native workflows using agents, prompts, instructions, and MCP servers to accelerate architecture analysis, implementation, and quality delivery."
+      }
+    },
+    "stack": {
+      "title": "Technical Stack",
+      "ex": "Expo Workflows",
+      "bff": "Backend-for-Frontend",
+      "ci": "CI/CD Delivery",
+      "ai": "AI-Driven Dev"
+    }
+  },
+  "projects": {
+    "hero": {
+      "badge": "Selected Works",
+      "title": "Project Case <span class=\"text-accent\">Studies</span>"
+    },
+    "common": {
+      "downloads": "Downloads",
+      "clinics": "Clinics and Hospitals"
+    },
+    "cards": {
+      "coca": {
+        "badge": "Marketplace",
+        "description": "Senior Full Stack React Native Engineer leading an offline-first architecture rebuild, secure native modules, and scalable backend-for-frontend integration on AWS.",
+        "metric": "Current",
+        "metric_label": "Role Timeline"
+      },
+      "nfl": {
+        "badge": "Sports + Media",
+        "description": "Senior React Native Engineer who architected and optimized a cross-platform player experience for live and on-demand streaming at enterprise scale."
+      },
+      "itau": {
+        "badge": "Banking",
+        "description": "React Native Engineer delivering secure biometric authentication, encrypted financial transactions, reusable native modules, and stable CI/CD for banking workloads."
+      },
+      "platanitos": {
+        "badge": "Ecommerce",
+        "description": "Full Stack React Native Engineer leading migration to React Native plus Expo, shipping iOS, Android, and Huawei releases, and integrating payments, search, and backend services."
+      },
+      "gpi": {
+        "badge": "Healthcare",
+        "description": "Full Stack Engineer developing medical annotation and reporting systems with JavaScript, Java, and Jasper Reports for European clinics and hospitals."
+      }
+    }
+  },
+  "timeline": {
+    "hero": {
+      "badge": "Experience & Leadership",
+      "title": "Experience <span class=\"text-accent\">Timeline</span>",
+      "description": "A resume-aligned timeline of large-scale mobile engineering delivery across U.S. and EU organizations, from healthcare systems to streaming, banking, ecommerce, and marketplace platforms."
+    },
+    "roles": {
+      "coca": "Senior Full Stack React Native Engineer - Marketplace",
+      "nfl": "Senior React Native Engineer - Media",
+      "itau": "React Native Engineer - Banking",
+      "platanitos": "Full Stack React Native Engineer - Ecommerce",
+      "gpi": "Full Stack Engineer - Healthcare"
+    },
+    "coca": {
+      "item1": "Built native modules in Swift and Java for secure biometrics and encrypted storage.",
+      "item2": "Led architectural rebuild into an offline-first React Native platform for low-connectivity reliability.",
+      "item3": "Designed a scalable backend-for-frontend architecture on AWS and established mobile architecture standards.",
+      "item4": "Mentored engineers and partnered with U.S.-based stakeholders on release coordination and architecture decisions."
+    },
+    "nfl": {
+      "item1": "Architected and optimized cross-platform TheoPlayerSDK video playback serving millions of users.",
+      "item2": "Improved startup performance and memory footprint in high-traffic environments.",
+      "item3": "Designed scalable architecture for live and on-demand streaming workloads."
+    },
+    "itau": {
+      "item1": "Built secure banking features from scratch, including biometric authentication and encrypted transactions.",
+      "item2": "Created reusable native modules and maintained 90%+ automated test coverage.",
+      "item3": "Strengthened CI/CD pipelines and collaborated with backend and security teams for compliance standards."
+    },
+    "platanitos": {
+      "item1": "Led migration from legacy web architecture to Mobile React Native plus Expo.",
+      "item2": "Delivered cross-platform releases for iOS, Android, and Huawei AppGallery.",
+      "item3": "Built ecommerce flows integrating Mercado Pago, Algolia, and Firebase.",
+      "item4": "Managed and mentored a remote engineering team while owning release pipelines and deployment strategy."
+    },
+    "gpi": {
+      "item1": "Led development of medical annotation systems and reporting engines with JavaScript, Java, and Jasper Reports.",
+      "item2": "Contributed to healthcare web systems used across 3000 clinics and hospitals in Europe."
+    },
+    "summary": {
+      "languages_badge": "Languages",
+      "languages_title": "Multilingual",
+      "languages_desc": "English (Advanced), Italian (Native), Spanish (Native), German (Basic)",
+      "education_badge": "Education",
+      "education_title": "Software Architecture",
+      "education_desc": "University TECSUP (Apr 2025 - Nov 2025) plus advanced training in SOLID, Clean Code, JavaScript patterns, CI/CD for React Native, Swift 5, and React Native advanced concepts.",
+      "stats_badge": "System Stats",
+      "exp_years": "Exp_Years",
+      "core_roles": "Core Roles",
+      "top_scale": "Top Scale"
+    }
+  }
+}

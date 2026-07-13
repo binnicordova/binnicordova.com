@@ -1,0 +1,219 @@
+{
+  "nav": {
+    "home": "ホーム",
+    "architecture": "アーキテクチャ",
+    "projects": "プロジェクト",
+    "timeline": "タイムライン",
+    "portfolio": "ポートフォリオ"
+  },
+  "lang": {
+    "switch_to_en": "言語を英語に切り替える",
+    "switch_to_de": "言語をドイツ語に切り替える",
+    "switch_to_it": "言語をイタリア語に切り替える",
+    "switch_to_es": "言語をスペイン語に切り替える",
+    "switch_to_pt": "言語をポルトガル語に切り替える",
+    "switch_to_ru": "言語をロシア語に切り替える",
+    "switch_to_zh": "言語を中国語に切り替える",
+    "switch_to_ja": "言語を日本語に切り替える"
+  },
+  "pages": {
+    "index": {
+      "meta": {
+        "title": "Binni Cordova | シニアソフトウェアエンジニア | モバイルアーキテクト",
+        "description": "React Native と Expo、オフラインファースト設計、フィンテックセキュリティ、メディア配信、AI 駆動開発に特化したシニアソフトウェアエンジニア兼モバイルアーキテクト。"
+      }
+    },
+    "architecture": {
+      "meta": {
+        "title": "技術アーキテクチャ | Binni Cordova のモバイルシステム",
+        "description": "モバイルアーキテクチャの全体像: React Native と Expo のワークフロー、セキュアなネイティブモジュール、オフラインファースト設計、BFF サービス、AI 駆動開発。"
+      }
+    },
+    "projects": {
+      "meta": {
+        "title": "プロジェクト事例 | Binni Cordova",
+        "description": "マーケットプレイス、スポーツ配信、銀行、EC、医療分野における、職務経歴と整合したモバイル事例。"
+      }
+    },
+    "timeline": {
+      "meta": {
+        "title": "経験タイムライン | Binni Cordova",
+        "description": "Coca-Cola、NFL+、Itau Bank、Platanitos、Gruppo GPI にまたがる職務経験を時系列で紹介。"
+      }
+    }
+  },
+  "index": {
+    "hero": {
+      "badge": "System Online // v4.2.0",
+      "title": "シニアソフトウェアエンジニア <br /><span class=\"text-accent\">モバイルアーキテクト（React Native, Expo）</span>",
+      "subtitle": "フィンテック、銀行、メディア、医療、マーケットプレイス、EC で数百万人に利用される本番クリティカルなモバイルシステムを設計。オフラインファースト、セキュアなネイティブモジュール、AI 駆動開発を強みとしています。",
+      "note": "多言語対応のエンジニアとして、グローバルな機会とリロケーションに対応可能です。",
+      "cta_architecture": "技術アーキテクチャを見る",
+      "cta_projects": "プロジェクトを見る"
+    },
+    "metrics": {
+      "top_downloads": "主要プロジェクトのダウンロード数（NFL+）",
+      "domains": "対応ドメイン数",
+      "clinics": "クリニック・病院"
+    },
+    "sitemap": {
+      "title": "サイトマップ",
+      "description": "このポートフォリオは、モバイル優先の閲覧性と AI 解析性を高めるため、目的別ページに分割されています。",
+      "architecture_title": "アーキテクチャ",
+      "architecture_desc": "BFF、サーバーレス、ネイティブモジュール、オフラインファースト、AI 駆動開発。",
+      "projects_title": "プロジェクト",
+      "projects_desc": "スポーツ、EC、フィンテック、グローバルマーケットプレイスの事例。",
+      "timeline_title": "タイムライン",
+      "timeline_desc": "リーダーシップの歩み、学習歴、システムレベルの成果。"
+    },
+    "faq": {
+      "badge": "ナレッジベース",
+      "title": "よくある質問",
+      "q1": "ここではどのようなモバイルプロジェクトを扱っていますか？",
+      "a1": "スポーツ配信、フィンテックセキュリティ、EC 近代化、サーバーレスアーキテクチャ、オフラインファーストなマーケットプレイスを紹介しています。",
+      "q2": "最もよく使う技術は何ですか？",
+      "a2": "Expo と React Native（Managed/Bare）を中心に、Swift、Java、Kotlin、TypeScript、GraphQL、REST API、AWS、GCloud、Firebase を活用しています。",
+      "q3": "高トラフィックと信頼性にどう対応していますか？",
+      "a3": "低レイテンシ設計、デバイス最適化、回復性のあるサービスオーケストレーション、強固なオブザーバビリティを組み合わせて対応します。",
+      "q4": "アーキテクチャ相談は依頼できますか？",
+      "a4": "はい。ホームの連絡導線から、背景、技術制約、納期を添えてご連絡ください。",
+      "q5": "React Native のおすすめ 3 つは？",
+      "a5": "意図を持ってメモ化を使い、低性能端末での過剰利用を避けること。ネイティブブリッジは独立モジュール化し、品質と保守性を高めること。OTA 更新で緊急修正を迅速に反映することです。",
+      "q6": "解決した本番バグの例を教えてください。",
+      "a6": "NFL CTV アプリで、再生/一時停止の連打により画面全体の再レンダリングが発生しメモリリークにつながる問題を発見。プレイヤー制御状態の分離、局所的なメモ化、コールバック安定化、残留リスナーのクリーンアップで解決しました。",
+      "q7": "なぜ企業モバイルで React Native と Expo を使うのですか？",
+      "a7": "React Native と Expo はクロスプラットフォーム開発を高速化しつつ、必要時にはセキュアなネイティブモジュールにも対応できます。重複実装を減らし、品質を保ったままリリース速度を高められます。"
+    }
+  },
+  "architecture": {
+    "hero": {
+      "badge": "システム仕様",
+      "title": "技術<span class=\"text-accent\">アーキテクチャ</span>",
+      "description": "大規模モバイルプロダクト向けの本番アーキテクチャ。React Native と Expo の開発速度に、ネイティブセキュリティ、オフライン信頼性、クラウド統合バックエンドを組み合わせます。"
+    },
+    "common": {
+      "production": "本番運用"
+    },
+    "cards": {
+      "bff": {
+        "title": "BFF アーキテクチャ",
+        "description": "モバイルクライアントを簡潔に保ちつつ、セキュリティ境界を強化し、低レイテンシのためにペイロード最適化する BFF を設計。"
+      },
+      "native": {
+        "title": "ネイティブモジュール",
+        "description": "Swift、Java、Kotlin による拡張で、安全な生体認証、暗号化ストレージ、JS 層を超えるハードウェア機能を実現。",
+        "ios": "iOS ネイティブ（Swift）",
+        "android": "Android ネイティブ（Java/Kotlin）"
+      },
+      "offline": {
+        "title": "オフラインファースト",
+        "description": "現場業務とマーケットプレイス向けに、ローカルプライバシーを考慮したオフラインファースト設計と、不安定ネットワーク下での堅牢な同期を提供。",
+        "item1": "耐久性の高いローカル状態とキュー処理",
+        "item2": "再試行安全な同期オーケストレーション",
+        "item3": "低接続環境での安定提供"
+      },
+      "serverless": {
+        "title": "サーバーレスアーキテクチャ",
+        "description": "スケーラブルなサービスと CI/CD 自動化により、リリース摩擦を減らし、配信信頼性を向上。"
+      },
+      "ai": {
+        "badge": "将来対応",
+        "title": "AI 駆動開発",
+        "description": "エージェント、プロンプト、指示、MCP サーバーを活用した AI ネイティブな開発フローで、設計分析から実装・品質までを加速。"
+      }
+    },
+    "stack": {
+      "title": "技術スタック",
+      "ex": "Expo ワークフロー",
+      "bff": "Backend-for-Frontend",
+      "ci": "CI/CD 配信",
+      "ai": "AI 駆動開発"
+    }
+  },
+  "projects": {
+    "hero": {
+      "badge": "主要実績",
+      "title": "プロジェクト<span class=\"text-accent\">事例</span>"
+    },
+    "common": {
+      "downloads": "ダウンロード数",
+      "clinics": "クリニック・病院"
+    },
+    "cards": {
+      "coca": {
+        "badge": "マーケットプレイス",
+        "description": "オフラインファースト再設計、セキュアなネイティブモジュール、AWS 上のスケーラブルな BFF 統合を主導するシニアフルスタック React Native エンジニア。",
+        "metric": "現在",
+        "metric_label": "在籍期間"
+      },
+      "nfl": {
+        "badge": "スポーツ + メディア",
+        "description": "ライブ/オンデマンド配信向けに、企業規模でのクロスプラットフォーム再生体験を設計・最適化したシニア React Native エンジニア。"
+      },
+      "itau": {
+        "badge": "銀行",
+        "description": "安全な生体認証、暗号化金融取引、再利用可能ネイティブモジュール、安定 CI/CD を実装した React Native エンジニア。"
+      },
+      "platanitos": {
+        "badge": "EC",
+        "description": "React Native + Expo への移行を主導し、iOS/Android/Huawei へ展開、決済・検索・バックエンド統合を実現したフルスタックエンジニア。"
+      },
+      "gpi": {
+        "badge": "医療",
+        "description": "JavaScript、Java、Jasper Reports で医療注釈・レポートシステムを開発し、欧州の医療機関向けに提供。"
+      }
+    }
+  },
+  "timeline": {
+    "hero": {
+      "badge": "経験とリーダーシップ",
+      "title": "経験<span class=\"text-accent\">タイムライン</span>",
+      "description": "医療、配信、銀行、EC、マーケットプレイスにわたる、米欧組織での大規模モバイル開発実績を時系列で紹介。"
+    },
+    "roles": {
+      "coca": "シニアフルスタック React Native エンジニア - マーケットプレイス",
+      "nfl": "シニア React Native エンジニア - メディア",
+      "itau": "React Native エンジニア - 銀行",
+      "platanitos": "フルスタック React Native エンジニア - EC",
+      "gpi": "フルスタックエンジニア - 医療"
+    },
+    "coca": {
+      "item1": "Swift と Java で安全な生体認証・暗号化ストレージ向けネイティブモジュールを構築。",
+      "item2": "低接続環境の信頼性向上のため、オフラインファースト React Native へ再設計を主導。",
+      "item3": "AWS 上でスケーラブルな BFF を設計し、モバイル設計標準を確立。",
+      "item4": "エンジニア育成と米国ステークホルダー連携によるリリース調整・設計意思決定を推進。"
+    },
+    "nfl": {
+      "item1": "数百万人規模に向けた TheoPlayerSDK のクロスプラットフォーム再生を設計・最適化。",
+      "item2": "高トラフィック環境で起動性能とメモリ効率を改善。",
+      "item3": "ライブとオンデマンド双方に対応するスケーラブルな配信アーキテクチャを設計。"
+    },
+    "itau": {
+      "item1": "生体認証と暗号化取引を含む銀行機能をゼロから構築。",
+      "item2": "再利用可能ネイティブモジュールを作成し、90% 以上の自動テストカバレッジを維持。",
+      "item3": "CI/CD を強化し、バックエンド・セキュリティチームと連携して準拠要件に対応。"
+    },
+    "platanitos": {
+      "item1": "レガシー Web から Mobile React Native + Expo への移行を主導。",
+      "item2": "iOS、Android、Huawei AppGallery へクロスプラットフォーム配信を実現。",
+      "item3": "Mercado Pago、Algolia、Firebase を統合した EC フローを構築。",
+      "item4": "リモート開発チームをマネジメントし、リリースパイプラインとデプロイ戦略を主導。"
+    },
+    "gpi": {
+      "item1": "JavaScript、Java、Jasper Reports を用いた医療注釈・レポートエンジン開発を主導。",
+      "item2": "欧州 3000 以上の医療機関で利用される医療 Web システムに貢献。"
+    },
+    "summary": {
+      "languages_badge": "言語",
+      "languages_title": "多言語対応",
+      "languages_desc": "英語（上級）、イタリア語（母語）、スペイン語（母語）、ドイツ語（初級）",
+      "education_badge": "学歴",
+      "education_title": "ソフトウェアアーキテクチャ",
+      "education_desc": "University TECSUP（2025年4月 - 2025年11月）に加え、SOLID、Clean Code、JavaScript パターン、React Native 向け CI/CD、Swift 5、React Native 上級の研修を修了。",
+      "stats_badge": "システム指標",
+      "exp_years": "経験年数",
+      "core_roles": "主要ロール",
+      "top_scale": "最大規模"
+    }
+  }
+}

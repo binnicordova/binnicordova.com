@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-  <title>Technical Architecture | Mobile Systems by Binni Cordova</title>
-  <meta name="description" content="Mobile architecture systems map: React Native and Expo workflows, secure native modules, offline-first design, BFF services, and AI-driven development." />
+  <title>Technical Architecture — Mobile Architect (Vancouver, BC) | Binni Cordova</title>
+  <meta name="description" content="Vancouver-based mobile architecture: React Native, Expo, secure native modules, offline-first systems, and Backend-for-Frontend design. Open to Senior Software Engineer (Mobile App) roles in Vancouver." />
   <meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1" />
   <link rel="canonical" href="https://binnicordova.com/architecture.html" />
   <link rel="alternate" type="text/plain" href="/llms.txt" title="LLMs Directory" />
@@ -26,8 +26,8 @@
     ]
   }
   </script>
-  <script src="https://cdn.tailwindcss.com"></script>
-  <link rel="stylesheet" href="https://unpkg.com/aos@2.3.4/dist/aos.css" />
+  <script src="/assets/vendor/tailwindcss-cdn.js"></script>
+  <link rel="stylesheet" href="/assets/vendor/aos.css" />
   <script>
     tailwind.config = {
       darkMode: 'class',
@@ -55,9 +55,7 @@
       }
     }
   </script>
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/assets/fonts/fonts.css" />
   <link rel="stylesheet" href="/common/site.css" />
   <style>
     body { background: radial-gradient(circle at 15% -10%, rgba(68,226,205,.16), transparent 36%), radial-gradient(circle at 85% 110%, rgba(62,112,220,.14), transparent 38%), #051424; }
@@ -66,15 +64,15 @@
 <body data-page="architecture" class="dark text-txt font-body grid-bg min-h-screen">
   <div id="site-header"></div>
 
-  <main class="max-w-6xl mx-auto px-4 md:px-8 pt-10 pb-24">
-    <p data-aos="fade-down" class="font-mono text-[11px] uppercase tracking-[0.2em] text-accent">System Specification</p>
-    <h1 data-aos="fade-up" data-aos-delay="80" class="font-heading text-5xl md:text-7xl leading-[0.95] mt-4">Technical <span class="text-accent">Architecture</span></h1>
-    <p data-aos="fade-up" data-aos-delay="140" class="text-muted max-w-3xl mt-6 text-lg leading-relaxed">Production architecture for large-scale mobile products, combining React Native and Expo delivery speed with native security modules, offline-first reliability, and cloud-integrated backend systems.</p>
+  <main class="max-w-6xl mx-auto px-4 md:px-8 pt-10 pb-24 space-y-12">
+    <p data-i18n="architecture.hero.badge" data-aos="fade-down" class="font-mono text-[11px] uppercase tracking-[0.2em] text-accent">System Specification</p>
+    <h1 data-i18n-html="true" data-i18n="architecture.hero.title" data-aos="fade-up" data-aos-delay="80" class="font-heading text-5xl md:text-7xl leading-[0.95] mt-4">Technical <span class="text-accent">Architecture</span></h1>
+    <p data-i18n="architecture.hero.description" data-aos="fade-up" data-aos-delay="140" class="text-muted max-w-3xl mt-6 text-lg leading-relaxed">Production architecture for large-scale mobile products combining React Native and Expo delivery speed with secure native modules, offline-first reliability, and cloud-integrated Backend-for-Frontend systems. Core disciplines: TypeScript, GraphQL/REST APIs, CI/CD (GitHub Actions), EAS builds, OTA delivery, observability, performance tuning, and release ownership.</p>
 
     <section class="mt-10 grid grid-cols-1 md:grid-cols-2 gap-4" aria-label="Architecture capabilities">
       <article data-aos="fade-up" class="rounded-xl border border-line/60 bg-panel/80 p-6">
-        <h2 class="font-heading text-3xl">BFF Architecture</h2>
-        <p class="text-muted mt-3 leading-relaxed">Designing backend-for-frontend services to simplify mobile clients, enforce security boundaries, and optimize payloads for low-latency app experiences.</p>
+        <h2 data-i18n="architecture.cards.bff.title" class="font-heading text-3xl">BFF Architecture</h2>
+        <p data-i18n="architecture.cards.bff.description" class="text-muted mt-3 leading-relaxed">Designing Backend-for-Frontend services (GraphQL and REST) to simplify mobile clients, enforce security boundaries, optimize payloads for low-latency experiences, and centralize auth, caching, and observability.</p>
         <div class="mt-5 flex flex-wrap gap-2 text-xs font-mono uppercase">
           <span class="px-2 py-1 border border-line rounded bg-panel2/70">AWS</span>
           <span class="px-2 py-1 border border-line rounded bg-panel2/70">GraphQL</span>
@@ -82,27 +80,27 @@
         </div>
       </article>
       <article data-aos="fade-up" data-aos-delay="80" class="rounded-xl border border-line/60 bg-panel/80 p-6">
-        <h2 class="font-heading text-3xl">Native Modules</h2>
-        <p class="text-muted mt-3 leading-relaxed">Extending React Native with Swift, Java, and Kotlin modules for secure biometrics, encrypted storage, and hardware-level capabilities beyond the JS layer.</p>
+        <h2 data-i18n="architecture.cards.native.title" class="font-heading text-3xl">Native Modules</h2>
+        <p data-i18n="architecture.cards.native.description" class="text-muted mt-3 leading-relaxed">Extending React Native with Swift, Java, and Kotlin modules for secure biometrics, encrypted keychain/storage, hardware-level capabilities, and reusable native bridges with TypeScript typings and automated tests.</p>
         <div class="mt-5 space-y-3 text-sm font-mono text-muted">
-          <div class="flex justify-between gap-3"><span>iOS Native (Swift)</span><span class="text-accent">Production</span></div>
+          <div class="flex justify-between gap-3"><span data-i18n="architecture.cards.native.ios">iOS Native (Swift)</span><span data-i18n="architecture.common.production" class="text-accent">Production</span></div>
           <div class="h-1 bg-panel2 rounded"><div class="h-1 w-[88%] bg-accent rounded"></div></div>
-          <div class="flex justify-between gap-3"><span>Android Native (Java/Kotlin)</span><span class="text-accent">Production</span></div>
+          <div class="flex justify-between gap-3"><span data-i18n="architecture.cards.native.android">Android Native (Java/Kotlin)</span><span data-i18n="architecture.common.production" class="text-accent">Production</span></div>
           <div class="h-1 bg-panel2 rounded"><div class="h-1 w-[84%] bg-accent rounded"></div></div>
         </div>
       </article>
       <article data-aos="fade-up" data-aos-delay="160" class="rounded-xl border border-line/60 bg-panel/80 p-6">
-        <h2 class="font-heading text-3xl">Offline-First</h2>
-        <p class="text-muted mt-3 leading-relaxed">Local-privacy and offline-first architecture for field teams and marketplace workflows, with robust synchronization for unstable network conditions.</p>
+        <h2 data-i18n="architecture.cards.offline.title" class="font-heading text-3xl">Offline-First</h2>
+        <p data-i18n="architecture.cards.offline.description" class="text-muted mt-3 leading-relaxed">Local-privacy and offline-first architecture for field teams and marketplace workflows, with durable local state, conflict-safe sync orchestration, background queues, and resilient low-connectivity delivery strategies.</p>
         <ul class="mt-5 space-y-2 text-sm text-muted">
-          <li>Durable local state and queued operations</li>
-          <li>Retry-safe sync orchestration</li>
-          <li>Resilient low-connectivity delivery</li>
+          <li data-i18n="architecture.cards.offline.item1">Durable local state and queued operations</li>
+          <li data-i18n="architecture.cards.offline.item2">Retry-safe sync orchestration</li>
+          <li data-i18n="architecture.cards.offline.item3">Resilient low-connectivity delivery</li>
         </ul>
       </article>
       <article data-aos="fade-up" data-aos-delay="240" class="rounded-xl border border-line/60 bg-panel/80 p-6">
-        <h2 class="font-heading text-3xl">Serverless Architecture</h2>
-        <p class="text-muted mt-3 leading-relaxed">Building cloud-native workflows with scalable services and CI/CD automation to reduce release friction and improve delivery reliability.</p>
+        <h2 data-i18n="architecture.cards.serverless.title" class="font-heading text-3xl">Serverless Architecture</h2>
+        <p data-i18n="architecture.cards.serverless.description" class="text-muted mt-3 leading-relaxed">Building cloud-native workflows with scalable services, observability, and CI/CD automation to reduce release friction, enable auditability, and improve delivery reliability.</p>
         <div class="mt-5 flex flex-wrap gap-2 text-xs font-mono uppercase">
           <span class="px-2 py-1 border border-line rounded bg-panel2/70">AWS</span>
           <span class="px-2 py-1 border border-line rounded bg-panel2/70">Firebase</span>
@@ -111,9 +109,9 @@
         </div>
       </article>
       <article data-aos="fade-up" data-aos-delay="320" class="rounded-xl border border-accent/40 bg-panel2/80 p-6 shadow-glow">
-        <p class="font-mono text-[11px] uppercase tracking-[0.18em] text-accent">Future-Proofing</p>
-        <h2 class="font-heading text-4xl mt-2">AI-Driven Development</h2>
-        <p class="text-muted mt-3 leading-relaxed">AI-native workflows using agents, prompts, instructions, and MCP servers to accelerate architecture analysis, implementation, and quality delivery.</p>
+        <p data-i18n="architecture.cards.ai.badge" class="font-mono text-[11px] uppercase tracking-[0.18em] text-accent">Future-Proofing</p>
+        <h2 data-i18n="architecture.cards.ai.title" class="font-heading text-4xl mt-2">AI-Driven Development</h2>
+        <p data-i18n="architecture.cards.ai.description" class="text-muted mt-3 leading-relaxed">AI-native workflows using agents, prompts, instructions, and MCP servers to accelerate architecture analysis, implementation, and quality delivery.</p>
         <div class="mt-5 flex flex-wrap gap-2 text-xs font-mono uppercase">
           <span class="px-2 py-1 border border-line rounded bg-panel/70">Copilot</span>
           <span class="px-2 py-1 border border-line rounded bg-panel/70">MCP Servers</span>
@@ -124,21 +122,30 @@
       </article>
     </section>
 
+    <section id="contact" class="mt-8 text-center">
+      <p class="text-sm text-muted max-w-2xl mx-auto">Based in Vancouver, BC • Phone: +1-650-374-4225 • Open to Senior Software Engineer (Mobile App) roles in Vancouver • Hire or consult: <a href="https://linkedin.com/in/binnicordova" target="_blank" rel="noopener noreferrer" class="underline decoration-accent/60">LinkedIn</a> • <a href="https://github.com/binnicordova" target="_blank" rel="noopener noreferrer" class="underline decoration-accent/60">GitHub</a>. Architecture docs, sample native modules, and CI/CD examples available on request. <a href="/vancouver.html" class="underline decoration-accent/60">Local services</a></p>
+    </section>
+
     <section data-aos="zoom-in" class="mt-12 rounded-xl border border-line/60 bg-panel/70 p-6">
-      <h2 class="font-heading text-3xl">Technical Stack</h2>
+      <h2 data-i18n="architecture.stack.title" class="font-heading text-3xl">Technical Stack</h2>
       <div class="mt-5 grid grid-cols-2 md:grid-cols-5 gap-px border border-line/60 bg-line/40 rounded overflow-hidden text-center">
         <div class="bg-bg p-5"><p class="font-heading text-2xl text-accent">RN</p><p class="font-mono text-xs mt-1">React Native</p></div>
-        <div class="bg-bg p-5"><p class="font-heading text-2xl text-accent">EX</p><p class="font-mono text-xs mt-1">Expo Workflows</p></div>
-        <div class="bg-bg p-5"><p class="font-heading text-2xl text-accent">BFF</p><p class="font-mono text-xs mt-1">Backend-for-Frontend</p></div>
-        <div class="bg-bg p-5"><p class="font-heading text-2xl text-accent">CI</p><p class="font-mono text-xs mt-1">CI/CD Delivery</p></div>
-        <div class="bg-bg p-5"><p class="font-heading text-2xl text-accent">AI</p><p class="font-mono text-xs mt-1">AI-Driven Dev</p></div>
+        <div class="bg-bg p-5"><p class="font-heading text-2xl text-accent">EX</p><p data-i18n="architecture.stack.ex" class="font-mono text-xs mt-1">Expo Workflows</p></div>
+        <div class="bg-bg p-5"><p class="font-heading text-2xl text-accent">BFF</p><p data-i18n="architecture.stack.bff" class="font-mono text-xs mt-1">Backend-for-Frontend</p></div>
+        <div class="bg-bg p-5"><p class="font-heading text-2xl text-accent">CI</p><p data-i18n="architecture.stack.ci" class="font-mono text-xs mt-1">CI/CD Delivery</p></div>
+        <div class="bg-bg p-5"><p class="font-heading text-2xl text-accent">AI</p><p data-i18n="architecture.stack.ai" class="font-mono text-xs mt-1">AI-Driven Dev</p></div>
       </div>
     </section>
   </main>
 
   <div id="site-mobile-nav"></div>
-  <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+  <script src="/assets/vendor/aos.js"></script>
   <script src="/common/components.js"></script>
   <script src="/common/site.js"></script>
+  <script src="/assets/i18n.js"></script>
+  <script defer src="/__/firebase/9.22.2/firebase-app-compat.js"></script>
+  <script defer src="/__/firebase/9.22.2/firebase-analytics-compat.js"></script>
+  <script defer src="/__/firebase/init.js"></script>
+  <script src="/assets/analytics.js"></script>
 </body>
 </html>
